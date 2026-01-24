@@ -18,3 +18,6 @@ Make sure you have:
 ```bash
 git clone https://github.com/USERNAME/REPO_NAME.git
 
+---
+
+📂 Step 2: Enter the Repository Folder
