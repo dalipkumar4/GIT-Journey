@@ -67,13 +67,13 @@ GIT_COMMITTER_DATE="2025-01-10T14:00:00"
 ```
 Create the commit:
 ```bash
-GIT_COMMITTER_DATE="2025-01-10T14:00:00"
+git commit -m "message"
 ```
 ---
 
 ## 🚀 Step 9: Push to Your Branch
 ```bash
-git push origin changes
+git push origin 'branch_name'
 ```
 ---
 
@@ -97,5 +97,5 @@ gh pr status
 
 ## ✍️ Merge Pull Request
 ```bash
-gh pr merge 86 --merge
+gh pr merge 'PR No' --merge
 ```
