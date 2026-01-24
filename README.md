@@ -17,7 +17,7 @@ Make sure you have:
 ## 📥 Step 1: Clone the GitHub Repository
 ```bash
 git clone https://github.com/USERNAME/REPO_NAME.git
-
+```
 ---
 
 📂 Step 2: Enter the Repository Folder
