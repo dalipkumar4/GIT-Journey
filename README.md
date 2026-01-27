@@ -56,7 +56,7 @@ git status
 ```
 ---
 
-## 🕰️ Step 8: Commit With a Past Date in Git Bash (Optional)
+## 🕰️ Step 8: Commit With a Specific Date in Git Bash (Optional)
 Set author date:
 ```bash
 export GIT_AUTHOR_DATE="2025-01-10T14:00:00"
@@ -69,7 +69,7 @@ Create the commit:
 ```bash
 git commit -m "message"
 ```
-## 🕰️ Commit With a Past Date in Powershell (Optional)
+## 🕰️ Commit With a Specific Date in Powershell (Optional)
 Set author date:
 ```bash
 env$GIT_AUTHOR_DATE="2025-01-10T14:00:00"
