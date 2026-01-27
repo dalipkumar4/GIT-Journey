@@ -59,11 +59,11 @@ git status
 ## 🕰️ Step 8: Commit With a Past Date (Optional)
 Set author date:
 ```bash
-GIT_AUTHOR_DATE="2025-01-10T14:00:00"
+export GIT_AUTHOR_DATE="2025-01-10T14:00:00"
 ```
 Set committer date:
 ```bash
-GIT_COMMITTER_DATE="2025-01-10T14:00:00"
+export GIT_COMMITTER_DATE="2025-01-10T14:00:00"
 ```
 Create the commit:
 ```bash
